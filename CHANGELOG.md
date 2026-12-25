@@ -1,6 +1,7 @@
 ## Unreleased
 
 - Point user-facing documentation links at https://docs.farazsms.com.
+- Default REST API base URL is `https://api.farazsms.com`.
 
 ## 1.0.0
 

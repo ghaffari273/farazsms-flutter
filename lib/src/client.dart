@@ -7,7 +7,7 @@ import 'exceptions.dart';
 import 'models.dart';
 
 /// Default Faraz SMS API base URL.
-const String farazSmsDefaultBaseUrl = 'https://api.iranpayamak.com';
+const String farazSmsDefaultBaseUrl = 'https://api.farazsms.com';
 
 /// Endpoint paths of the Faraz SMS web service.
 class FarazSmsEndpoints {
@@ -19,7 +19,7 @@ class FarazSmsEndpoints {
 
 /// Client for the official Faraz SMS REST API.
 ///
-/// Every request is sent to `https://api.iranpayamak.com` with the
+/// Every request is sent to `https://api.farazsms.com` with the
 /// `Api-Key: <YOUR_API_KEY>` header and JSON bodies.
 ///
 /// ```dart

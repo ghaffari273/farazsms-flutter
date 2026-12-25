@@ -7,7 +7,7 @@ Official **Dart / Flutter** client for the [Faraz SMS](https://farazsms.com) web
 - Injectable `http.Client` for easy testing
 - Pure Dart — works in Flutter (Android, iOS, desktop) and Dart server apps
 
-The package talks to the official Faraz SMS REST API at `https://api.iranpayamak.com`
+The package talks to the official Faraz SMS REST API at `https://api.farazsms.com`
 using the `Api-Key: <YOUR_API_KEY>` header and JSON bodies.
 
 ## Install
@@ -71,7 +71,7 @@ Future<void> main() async {
 | `apiKey` | — | **Required.** Sent as the `Api-Key` header. |
 | `lineNumber` | — | Default sender line when a call omits `lineNumber`. |
 | `numberFormat` | `NumberFormat.english` | `english` or `persian`. |
-| `baseUrl` | `https://api.iranpayamak.com` | Override the API base URL. |
+| `baseUrl` | `https://api.farazsms.com` | Override the API base URL. |
 | `timeout` | 30 seconds | Request timeout. |
 | `httpClient` | new `http.Client()` | Custom client, e.g. `MockClient` in tests. |
 

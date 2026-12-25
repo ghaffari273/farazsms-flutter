@@ -44,9 +44,9 @@ void main() {
     });
 
     test('default base url', () {
-      expect(farazSmsDefaultBaseUrl, 'https://api.iranpayamak.com');
+      expect(farazSmsDefaultBaseUrl, 'https://api.farazsms.com');
       expect(
-          FarazSmsClient(apiKey: 'k').baseUrl, 'https://api.iranpayamak.com');
+          FarazSmsClient(apiKey: 'k').baseUrl, 'https://api.farazsms.com');
     });
   });
 
@@ -64,7 +64,7 @@ void main() {
       final r = log.single;
       expect(r.request.method, 'POST');
       expect(r.request.url.toString(),
-          'https://api.iranpayamak.com/ws/v1/sms/simple');
+          'https://api.farazsms.com/ws/v1/sms/simple');
       expect(r.header('Api-Key'), 'test-key');
       expect(r.header('Content-Type'), contains('application/json'));
       expect(r.header('Accept'), 'application/json');
@@ -132,7 +132,7 @@ void main() {
           recipient: '09120000000',
           attributes: {'var1': 1, 'var2': '2'});
       expect(log.single.request.url.toString(),
-          'https://api.iranpayamak.com/ws/v1/sms/pattern');
+          'https://api.farazsms.com/ws/v1/sms/pattern');
       expect(log.single.json, {
         'code': 'SJ3FgPrE0C',
         'recipient': '09120000000',
@@ -193,7 +193,7 @@ void main() {
       final res = await sms.getBalance();
       expect(log.single.request.method, 'GET');
       expect(log.single.request.url.toString(),
-          'https://api.iranpayamak.com/ws/v1/account/balance');
+          'https://api.farazsms.com/ws/v1/account/balance');
       expect(log.single.header('Content-Type'), isNull);
       expect(res.data?.balanceAmount, 5000);
       expect(res.data?.balanceCount, 25);
@@ -208,9 +208,9 @@ void main() {
       await sms.getLines();
       await sms.getLines(search: '021 000', isDedicated: true);
       expect(log[0].request.url.toString(),
-          'https://api.iranpayamak.com/ws/v1/lines/accessible');
+          'https://api.farazsms.com/ws/v1/lines/accessible');
       expect(log[1].request.url.toString(),
-          'https://api.iranpayamak.com/ws/v1/lines/accessible?search=021+000&is_dedicated=1');
+          'https://api.farazsms.com/ws/v1/lines/accessible?search=021+000&is_dedicated=1');
     });
 
     test('custom base url with trailing slash', () async {
