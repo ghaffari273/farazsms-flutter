@@ -1,3 +1,7 @@
+## Unreleased
+
+- Point user-facing documentation links at https://docs.farazsms.com.
+
 ## 1.0.0
 
 - Initial release of the official Faraz SMS Dart/Flutter client.
